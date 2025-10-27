@@ -43,7 +43,6 @@ export default function ImageGallery() {
   <div className="w-full max-w-[900px] mx-auto">
 
 
-        {/* Header Section */}
         <div className="flex items-center justify-between mb-6">
           <div className="bg-[#2a3138] px-6 py-3 rounded-full">
             <h2 className="text-xl font-semibold text-white">Gallery</h2>
@@ -80,14 +79,12 @@ export default function ImageGallery() {
           </div>
         </div>
 
-        {/* Image Grid */}
         <div className="gallery-grid flex gap-4 overflow-x-auto pb-4 scrollbar-hide">
           {images.map((img, index) => (
             <div 
               key={index}
               className="relative flex-shrink-0 w-64 h-64 rounded-3xl overflow-hidden group cursor-pointer"
             >
-              {/* Image */}
               <img 
                 src={img}
                 alt={`Gallery ${index + 1}`}

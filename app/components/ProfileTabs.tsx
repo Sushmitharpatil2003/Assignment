@@ -87,7 +87,7 @@ export default function ProfileTabs() {
               <button
                 key={tab.id}
                 onClick={() => setActiveTab(tab.id)}
-                className={`relative flex-1 px-8 py-4 rounded-[24px] text-base font-normal transition-all duration-300 ${
+                className={`relative flex-1 px-8 py-4 rounded-[24px] text-base font-normal transition-all duration-600 ${
                   activeTab === tab.id
                     ? "text-white"
                     : "text-gray-400 hover:text-gray-300 hover:shadow-[0_4px_12px_rgba(0,0,0,0.3)]"
@@ -127,8 +127,7 @@ export default function ProfileTabs() {
             </div>
           </div>
 
-          {/* Question Icon */}
-          <div className="absolute top-8 left-6">
+          <div className="absolute top-5 ">
             <button className="w-10 h-10 rounded-full bg-gradient-to-b from-[#353d45] to-[#2a3139] flex items-center justify-center text-gray-400 hover:from-[#3d454d] hover:to-[#323941] active:translate-y-1 transition-all duration-150 shadow-[0_5px_0_0_rgba(15,18,22,1),0_7px_10px_-2px_rgba(0,0,0,0.4)] active:shadow-[0_2px_0_0_rgba(15,18,22,1),0_4px_6px_-2px_rgba(0,0,0,0.4)]">
               <svg
                 width="18"
@@ -141,24 +140,6 @@ export default function ProfileTabs() {
                   d="M8 0C3.6 0 0 3.6 0 8s3.6 8 8 8 8-3.6 8-8-3.6-8-8-8zm0 13.5c-.4 0-.8-.3-.8-.8s.3-.8.8-.8.8.3.8.8-.4.8-.8.8zm1-3.6c-.2.2-.3.4-.3.7v.4c0 .3-.2.5-.5.5s-.5-.2-.5-.5v-.4c0-.6.2-1.1.6-1.5.5-.5.8-.9.8-1.4 0-.9-.7-1.7-1.6-1.7-.9 0-1.6.7-1.6 1.6 0 .3-.2.5-.5.5s-.5-.2-.5-.5c0-1.5 1.2-2.6 2.6-2.6s2.6 1.2 2.6 2.6c0 .8-.4 1.5-1.1 2.3z"
                   fill="currentColor"
                 />
-              </svg>
-            </button>
-          </div>
-
-          {/* Grid Icon */}
-          <div className="absolute bottom-8 left-6">
-            <button className="w-10 h-10 rounded-sm bg-gradient-to-b from-[#353d45] to-[#2a3139] flex items-center justify-center text-gray-500 hover:from-[#3d454d] hover:to-[#323941] active:translate-y-1 transition-all duration-150 shadow-[0_5px_0_0_rgba(15,18,22,1),0_7px_10px_-2px_rgba(0,0,0,0.4)] active:shadow-[0_2px_0_0_rgba(15,18,22,1),0_4px_6px_-2px_rgba(0,0,0,0.4)]">
-              <svg
-                width="18"
-                height="18"
-                viewBox="0 0 18 18"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <rect x="2" y="2" width="5" height="5" fill="currentColor" opacity="0.6"/>
-                <rect x="2" y="9" width="5" height="5" fill="currentColor" opacity="0.6"/>
-                <rect x="9" y="2" width="5" height="5" fill="currentColor" opacity="0.6"/>
-                <rect x="9" y="9" width="5" height="5" fill="currentColor" opacity="0.6"/>
               </svg>
             </button>
           </div>
